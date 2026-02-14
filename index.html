@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="fixed-top primaryBgColor py-3">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="logo col">
+            <a
+              class="btnPrimary fs-2 fw-bold text-decoration-none d-block mt-2"
+              href="#"
+              >Products</a
+            >
+          </div>
+          <div class="col align-items-center justify-content-end">
+            <ul
+              class="d-flex align-items-center justify-content-end h-100 list-unstyled"
+            >
+              <li>
+                <a href="#" class="registerNav btn btnBorderPrimary me-3 btn-lg"
+                  >Register</a
+                >
+              </li>
+              <li>
+                <a href="#" class="loginNav btn btnBorderSecondary btn-lg"
+                  >Login</a
+                >
+              </li>
+              <ul
+                class="userDetails list-unstyled d-none w-100 justify-content-end gap-3 align-items-center"
+              >
+                <li class="position-relative">
+                  <a class="cartIcon d-block position-relative" href="#">
+                    <i
+                      class="fa-solid fa-cart-shopping fs-4 textSecondaryColor"
+                    ></i>
+                    <span
+                      class="productsQuantity textSecondaryBgColor text-white text-center rounded-circle position-absolute"
+                    ></span>
+                  </a>
+                  <div
+                    class="position-absolute d-none cartOfProducts text-center rounded-3"
+                  >
+                    <div class="cartContainer row mx-0 pt-3 gap-3"></div>
+                    <a href="cart.html" class="btn btnBorderPrimary w-100 mt-3">
+                      View all
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <a class="logout" href="#">
+                    <i
+                      class="fa-solid fs-4 px-3 textSecondaryColor fa-arrow-right-from-bracket"
+                    ></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="newUser text-decoration-none btnPrimary fw-semibold d-block fs-4"
+                  ></a>
+                </li>
+              </ul>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="space"></div>
+    <section>
+      <div class="container">
+        <div class="row align-items-center gap-4 py-3">
+          <div class="col">
+            <select class="form-select">
+              <option class="" selected value="name">
+                Search by Product Name
+              </option>
+              <option value="category">Search by Category</option>
+            </select>
+          </div>
+          <div class="col-7">
+            <div class="form-floating rounded-3" style="height: 39px">
+              <input
+                style="min-height: 0"
+                type="search"
+                class="form-control border-0 py-0 h-100"
+                id="searchInput"
+                placeholder="Search ..."
+              />
+              <label class="labelSearch py-1" for="searchInput"
+                >Search ...</label
+              >
+            </div>
+          </div>
+          <div class="col">
+            <button type="button" class="search btn w-100 btnPrimaryColor">
+              Search
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="products">
+      <div class="container">
+        <div class="row gx-5 gy-4">
+          <div class="notFound my-4 fs-4 fw-semibold textSecondaryColor">
+            Product not found
+          </div>
+        </div>
+      </div>
+    </section>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/user.js"></script>
+  </body>
+</html>

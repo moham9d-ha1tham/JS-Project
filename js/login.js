@@ -50,4 +50,15 @@ function login() {
     window.location.href = "register.html";
   });
 }
+document.querySelector("#loginPasswordShow").addEventListener("click", () => {
+  if (loginPassword.type == "password") {
+    loginPassword.type = "text";
+    document.querySelector("#loginPasswordShow").innerHTML =
+      `<i class="fa-solid fa-eye"></i>`;
+  } else {
+    loginPassword.type = "password";
+    document.querySelector("#loginPasswordShow").innerHTML =
+      `<i class="fa-solid fa-eye-slash"></i>`;
+  }
+});
 login();

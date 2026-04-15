@@ -10,7 +10,7 @@ class User {
     this.confirmPassword = confirmPassword;
   }
   register() {
-    if (this.password.length !== 8) {
+    if (this.password.length < 8) {
       return alert("password must be 8 character or more");
     }
     if (this.password !== this.confirmPassword) {
@@ -86,5 +86,30 @@ function registration() {
     window.location.href = "login.html";
   });
 }
-
+document
+  .querySelector("#registerPasswordShow")
+  .addEventListener("click", () => {
+    if (registerPassword.type == "password") {
+      registerPassword.type = "text";
+      document.querySelector("#registerPasswordShow").innerHTML =
+        `<i class="fa-solid fa-eye"></i>`;
+    } else {
+      registerPassword.type = "password";
+      document.querySelector("#registerPasswordShow").innerHTML =
+        `<i class="fa-solid fa-eye-slash"></i>`;
+    }
+  });
+document
+  .querySelector("#registerConfirmPasswordShow")
+  .addEventListener("click", () => {
+    if (registerConfirmPassword.type == "password") {
+      registerConfirmPassword.type = "text";
+      document.querySelector("#registerConfirmPasswordShow").innerHTML =
+        `<i class="fa-solid fa-eye"></i>`;
+    } else {
+      registerConfirmPassword.type = "password";
+      document.querySelector("#registerConfirmPasswordShow").innerHTML =
+        `<i class="fa-solid fa-eye-slash"></i>`;
+    }
+  });
 registration();

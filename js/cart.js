@@ -27,7 +27,7 @@ function appearProductsInCart() {
     return cart
       .map((product) => {
         return `
-      <div class="col-6">
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
         <div class="productInCart rounded-4 p-3">
           <div class="row justify-content-center align-items-center">
             <div class="col-4">
@@ -43,20 +43,22 @@ function appearProductsInCart() {
                   ${product.quantity}
                 </span>
               </p>
-              <span
-                class="increaseQuantity"
-                data-id="${product.id}"
-                onclick="increase(this)">
-                <i class="fa-solid fa-plus me-2 fs-5"></i>
-              </span>
-              <span
-                class="decreaseQuantity"
-                data-id="${product.id}"
-                onclick="decrease(this)">
-                <i class="fa-solid fa-minus fs-5"></i>
-              </span>
+              <p>
+                <span
+                  class="increaseQuantity"
+                  data-id="${product.id}"
+                  onclick="increase(this)">
+                  <i class="fa-solid fa-plus me-2 fs-5 p-1 rounded-3 border border-secondary btn"></i>
+                </span>
+                <span
+                  class="decreaseQuantity"
+                  data-id="${product.id}"
+                  onclick="decrease(this)">
+                  <i class="fa-solid fa-minus fs-5  me-2 fs-5 p-1 rounded-3 border border-secondary btn"></i>
+                </span>
+              </p>
               <button
-                class="btn btn-outline-danger ms-4"
+                class="btn btn-outline-danger d-block ms-auto"
                 data-id="${product.id}"
                 onclick="removeProduct(this)">
                 Remove From Cart
@@ -80,7 +82,7 @@ function appearProductsInFavourites() {
     return favourites
       .map((product) => {
         return `
-        <div class="col-3 mt-0 mb-3">
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
         <div class="rounded-4">
           <div class="card p-3 pb-0 text-center">
             <div class="card-img-top">
@@ -108,13 +110,7 @@ function totalPrice() {
   });
   return `Total Price: $${total}`;
 }
-// sectionPriceRow.innerHTML = `
-//   <div class="text-center textPrimaryColor rounded-3 fs-4 fw-semibold">
-//   <span class="totalPrice fs-5">
-//   ${totalPrice()}
-//   </span>
-//   </div>
-// `;
+
 productsCart.innerHTML = appearProductsInCart();
 sectionFavourites.innerHTML = appearProductsInFavourites();
 function showQuantity(productId) {

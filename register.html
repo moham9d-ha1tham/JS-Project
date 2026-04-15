@@ -16,7 +16,8 @@
   </head>
   <body
     class="min-vh-100 d-flex flex-column align-items-center justify-content-center"
-  ><div class="header fixed-top primaryBgColor py-3">
+  >
+    <div class="header fixed-top primaryBgColor py-3">
       <div class="container-fluid">
         <div class="row">
           <div class="logo col">
@@ -35,8 +36,8 @@
         <div class="row w-100">
           <div class="registerSection p-3 cardBgColor rounded-4">
             <form class="registerForm">
-              <div class="row mx-auto p-0 col-lg-12 col-md-6">
-                <div class="form-floating ps-0 mb-3 col w-100">
+              <div class="row mx-auto p-0 col-lg-12 col-md-6 w-100">
+                <div class="form-floating p-0 pe-md-1 mb-3 col-12 col-md-6">
                   <input
                     type="text"
                     class="form-control"
@@ -46,7 +47,9 @@
                   />
                   <label for="registerFirstName">Your first Name</label>
                 </div>
-                <div class="form-floating pe-0 mb-3 col">
+                <div
+                  class="form-floating ps-0 ps-md-1 pe-0 mb-3 col-12 col-md-6"
+                >
                   <input
                     type="text"
                     class="form-control"
@@ -59,7 +62,7 @@
                   >
                 </div>
               </div>
-              <div class="form-floating col-lg-12 col-md-6 mb-3">
+              <div class="form-floating col-lg-12 col-md-6 mb-3 w-100">
                 <input
                   type="text"
                   class="form-control"
@@ -69,7 +72,7 @@
                 />
                 <label for="registerUserName">Your username</label>
               </div>
-              <div class="form-floating col-lg-12 col-md-6 mb-3">
+              <div class="form-floating col-lg-12 col-md-6 mb-3 w-100">
                 <input
                   type="email"
                   class="form-control"
@@ -79,27 +82,41 @@
                 />
                 <label for="registerEmail">Your email</label>
               </div>
-              <div class="form-floating col-lg-12 col-md-6 mb-3">
-                <input
-                  type="password"
-                  class="form-control"
-                  id="registerPassword"
-                  placeholder="Your password"
-                  required
-                />
-                <label for="registerPassword">Your password</label>
-              </div>
-              <div class="form-floating col-lg-12 col-md-6 mb-3">
-                <input
-                  type="password"
-                  class="form-control"
-                  id="registerConfirmPassword"
-                  placeholder="Your password"
-                  required
-                />
-                <label for="registerConfirmPassword"
-                  >Your confirm password</label
+              <div class="row mx-auto p-0 col-lg-12 col-md-6 w-100">
+                <div class="form-floating p-0 pe-md-1 mb-3 col-12 col-md-6">
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="registerPassword"
+                    placeholder="Your password"
+                    required
+                  />
+                  <span
+                    class="position-absolute top-50 end-0 translate-middle"
+                    id="registerPasswordShow"
+                    ><i class="fa-solid fa-eye-slash"></i
+                  ></span>
+                  <label for="registerPassword">Your password</label>
+                </div>
+                <div
+                  class="form-floating ps-0 ps-md-1 pe-0 mb-3 col-12 col-md-6"
                 >
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="registerConfirmPassword"
+                    placeholder="Your confirm password"
+                    required
+                  />
+                  <span
+                    class="position-absolute top-50 end-0 translate-middle"
+                    id="registerConfirmPasswordShow"
+                    ><i class="fa-solid fa-eye-slash"></i
+                  ></span>
+                  <label for="registerConfirmPassword"
+                    >Your confirm password</label
+                  >
+                </div>
               </div>
               <div class="mb-2">
                 <input
@@ -110,12 +127,12 @@
               </div>
               <p class="textSecondaryColor mx-2">
                 Already have account?
-                <button
-                  class="btn btnBorderSecondary border border-secondary border-top-0 border-start-0 border-end-0 reLogin"
-                  type="button"
+                <a
+                  class="btn border border-secondary border-top-0 border-start-0 border-end-0 reLogin"
+                  href="#"
                 >
                   Login
-                </button>
+                </a>
               </p>
             </form>
           </div>
@@ -132,6 +149,5 @@
     <script src="js/bootstrap.bundle.min.js"></script>
     <script src="js/all.min.js"></script>
     <script src="js/register.js"></script>
-  </body>
   </body>
 </html>

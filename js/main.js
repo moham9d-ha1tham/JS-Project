@@ -135,7 +135,7 @@ const productsQuantity = document.querySelector(".productsQuantity");
 function elementsAreCreated(product) {
   function productCreated(product) {
     return (sectionOfProducts.innerHTML += `
-      <div class="col-4">
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
           <div class="card productCard">
             <div class="imageContainer">
               <img class="card-img-top opacity-0 " src="${product.frontImage}" alt="">

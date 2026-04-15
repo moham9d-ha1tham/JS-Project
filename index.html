@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="fixed-top primaryBgColor py-3">
+    <header class="fixed-top primaryBgColor py-3">
       <div class="container-fluid">
         <div class="row">
           <div class="logo col">
@@ -40,7 +40,7 @@
                 >
               </li>
               <ul
-                class="userDetails list-unstyled d-none w-100 justify-content-end gap-3 align-items-center"
+                class="userDetails list-unstyled d-none w-100 justify-content-end gap-md-2 align-items-center"
               >
                 <li class="position-relative">
                   <a class="cartIcon d-block position-relative" href="#">
@@ -78,12 +78,12 @@
           </div>
         </div>
       </div>
-    </div>
+    </header>
     <div class="space"></div>
     <section>
       <div class="container">
-        <div class="row align-items-center gap-4 py-3">
-          <div class="col">
+        <div class="row align-items-center py-3">
+          <div class="col-4 col-md">
             <select class="form-select">
               <option class="" selected value="name">
                 Search by Product Name
@@ -91,7 +91,7 @@
               <option value="category">Search by Category</option>
             </select>
           </div>
-          <div class="col-7">
+          <div class="col-8 col-md-7">
             <div class="form-floating rounded-3" style="height: 39px">
               <input
                 style="min-height: 0"
@@ -105,7 +105,7 @@
               >
             </div>
           </div>
-          <div class="col">
+          <div class="col mt-2 mt-md-0">
             <button type="button" class="search btn w-100 btnPrimaryColor">
               Search
             </button>
@@ -115,7 +115,7 @@
     </section>
     <section class="products">
       <div class="container">
-        <div class="row gx-5 gy-4">
+        <div class="row">
           <div class="notFound my-4 fs-4 fw-semibold textSecondaryColor">
             Product not found
           </div>

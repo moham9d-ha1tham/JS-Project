@@ -74,6 +74,9 @@
   background-color: var(--text-secondary) !important;
   color: var(--primary-color);
 }
+.btn:active{
+  background-color:var(--primary-color);
+}
 /* --------------------------------------------------------------------- */
 body {
   background-color: var(--primary-color);
@@ -105,7 +108,7 @@ body {
   top: 40px;
   background-color: var(--card-color);
 }
-.sectionPrice{
+.sectionPrice {
   height: 120px;
 }
 .sectionPrice .row div,
@@ -141,7 +144,22 @@ input:not(input[type="search"]):not(input[type="submit"]):not(
 .form-control:focus {
   border: 1px solid var(--text-primary);
 }
-
+#registerPasswordShow svg,
+#registerConfirmPasswordShow svg,
+#loginPasswordShow svg {
+  transform: scale(1.2);
+  cursor: pointer;
+  display: block;
+}
+#registerPassword:placeholder-shown + #registerPasswordShow svg {
+  display: none;
+}
+#registerConfirmPassword:placeholder-shown + #registerConfirmPasswordShow svg {
+  display: none;
+}
+#loginPassword:placeholder-shown + #loginPasswordShow svg {
+  display: none;
+}
 .imageContainer {
   transform-style: preserve-3d;
   position: relative;
